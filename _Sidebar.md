@@ -3,7 +3,7 @@
 * [Índice](https://github.com/Dessoftjed/JED/wiki/Índice)
 * [Lista de figuras](https://github.com/Dessoftjed/JED/wiki/Lista-de-figuras)
 * [Lista de tablas](https://github.com/Dessoftjed/JED/wiki/Lista-de-tablas)
-* [Introducción](https://github.com/Dessoftjed/JED/wiki/wiki/Introducción)
+* [Introducción](https://github.com/Dessoftjed/JED/wiki/Introducción)
 * [Participantes del proyecto](https://github.com/Dessoftjed/JED/wiki/Participantes-en-el-proyecto)
 * [Descripción del sistema actual](https://github.com/Dessoftjed/JED/wiki/Descripción-del-sistema-actual)
 * [Objetivos del sistema](https://github.com/Dessoftjed/JED/wiki/Objetivos-del-sistema)
