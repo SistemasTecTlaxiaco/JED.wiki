@@ -20,17 +20,17 @@
 ## Planeación
 * [Estructura de desglose de proyecto](https://github.com/Dessoftjed/JED/wiki/Estructura-de-desglose-de-proyecto)
 * [Diagrama de actividades de Gantt](https://github.com/Dessoftjed/JED/wiki/Diagrama-de-actividades-de-Gantt)
-### Plan de calidad
+## Plan de calidad
 * [Tareas del Plan de Calidad](https://github.com/Dessoftjed/JED/wiki/Tareas-del-Plan-de-Calidad)
 * [Test Case (Test link)](https://github.com/Dessoftjed/JED/wiki/Test-Case-(Test-link))
 * [Costos de desarrollo del proyecto](https://github.com/Dessoftjed/JED/wiki/Costos-de-desarrollo-del-proyecto)
 * [Rol y perfil del equipo de desarrollo](https://github.com/Dessoftjed/JED/wiki/Rol-y-perfil-del-equipo-de-desarrollo)
-#### Producto DRA
+## Producto DRA
 * [Vistas de Casos de Usos](https://github.com/Dessoftjed/JED/wiki/Vistasde-Casos-de-Usos)
 * [Diagrama de Clases](https://github.com/Dessoftjed/JED/wiki/Diagrama-de-Clases)
 
-##### Conclusión
+### Conclusión
 
-###### Anexos Cierre
+### Anexos Cierre
 
-####### Acrónimos
+### Acrónimos
