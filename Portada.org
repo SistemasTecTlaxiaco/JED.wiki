@@ -1,0 +1,84 @@
+             
+
+
+
+
+  #+BEGIN_QUOTE
+#+BEGIN_QUOTE
+ [[https://user-images.githubusercontent.com/61800187/104549678-efe5d780-55f8-11eb-9597-67cb729c2cf0.jpg ]]       [[https://user-images.githubusercontent.com/61800187/104554720-3b50b380-5602-11eb-9549-945dcf68f0a8.jpg]] [[https://user-images.githubusercontent.com/61800187/104549323-469ee180-55f8-11eb-93b2-797953e5ea32.png]]
+
+                                               
+#+END_QUOTE
+
+ 
+#+END_QUOTE
+
+
+
+
+
+#+BEGIN_QUOTE
+#+BEGIN_QUOTE
+
+** TECNOLÓGICO NACIONAL DE MÉXICO.
+** INSTITUTO TECNOLÓGICO DE TLAXIACO.
+
+*MATERIA*: INGENIERÍA DE SOFTWARE
+
+*DOCENTE*: ING. JOSÉ ALFREDO ROMAN CRUZ 
+
+
+*EQUIPO DE DESARROLLO*:
+#+END_QUOTE
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+#+BEGIN_QUOTE
+DIEGO GARCÍA BAUTÍSTA,
+#+END_QUOTE
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+#+BEGIN_QUOTE
+EMMANUEL RIAÑO HERNÁNDEZ,
+#+END_QUOTE
+
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+#+BEGIN_QUOTE
+PAULINO JOEL MARTÍNEZ VAZQUEZ.
+#+END_QUOTE
+
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+#+BEGIN_QUOTE
+
+*CARRERA*:INGENIERÍA EN SISTEMAS COMPUTACIONALES.
+
+
+
+*ESPECIALIDAD:*
+
+
+DESARROLLO DE SOFTWARE ISIE-DES-2019-01
+*SEMESTRE:*
+
+7US
+
+*LUGAR Y FECHA:*
+
+Instituto Tecnológico de Tlaxiaco a 14 de enero de 2021.
+
+#+END_QUOTE
+
+#+END_QUOTE
+
+
+
+
+
+
+
+
