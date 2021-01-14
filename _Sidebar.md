@@ -27,6 +27,7 @@
 * [Rol y perfil del equipo de desarrollo](https://github.com/Dessoftjed/JED/wiki/Rol-y-perfil-del-equipo-de-desarrollo)
 #### Producto DRA
 * [Vistas de Casos de Usos](https://github.com/Dessoftjed/JED/wiki/Vistas-de-Casos-de-Usos)
+* [Diagrama de Clases](https://github.com/Dessoftjed/JED/wiki/Diagrama-de-Clases)
 ##### Conclusión
 
 ###### Anexos Cierre
