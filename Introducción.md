@@ -1,7 +1,2 @@
-**Alcance**: ser reconocido como la mejor opción en sistemas con la capacidad de proporcionar
-desarrollo en restaurantes; agilizado e innovando los procesos de gestión en restaurantes de
-la región mixteca.
-***
-**Objetivo**: Desarrollar un sistema con la capacidad de control, gestión y administración de
-información creando un nuevo modelo para la adquisición de un servicio al mismo tiempo
-crear una cultura tecnológica en las nuevas generaciones.
+> **FOOD SISTEMATIC**, es un proyecto que consiste en el desarrollo e implementación de un sistema con el propósito de resolver las problemáticas que se presentan al ofrecer los servicios en los restaurantes, utilizando las herramientas tecnológicas necesarias para administrar y controlar los procesos de gestión del servicio. agilizando la administración de los recursos materiales y humanos, el tiempo al tomar las ordenes, entrega del pedido. garantizando los mejores beneficios para el desarrollo del restaurante. 
+>> Este sistema tiene la finalidad de agilizar, optimizar los procesos de gestión, administración y control del servicio que se proporciona dentro de un restaurante. La innovación está dada en llevar la administración adecuada de los recursos materiales y humanos con los que cuenta el restaurante propiciando a los dueños, empleados, clientes mayor seguridad mediante una plataforma que les permite llevar el control de las personas que tienen acceso al restaurante ya que la seguridad es fundamental para proteger la integridad de las personas que conforman el restaurante.
