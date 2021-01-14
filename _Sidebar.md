@@ -8,7 +8,7 @@
 * [Descripción del sistema actual](https://github.com/devjed2020/Repo3/wiki/Descripción-del-sistema-actual)
 * [Objetivos del sistema](https://github.com/devjed2020/Repo3/wiki/Objetivos-del-sistema)
 * [Contrato de lanzamiento del equipo de desarrollo](https://github.com/devjed2020/Repo3/wiki/Contrato-de-lanzamiento-del-equipo-de-desarrollo)
-* [Catálogo de requisitos del sistema](https://github.com/devjed2020/Repo3/wiki/Catálogo de requisitos del sistema)
+* [Catálogo de requisitos del sistema](https://github.com/devjed2020/Repo3/wiki/Catálogo-de-requisitos-del-sistema)
 * [Requisitos de Almacenamiento de Información](https://github.com/devjed2020/Repo3/wiki/Requisitos-de-almacenamiento-de-información)
 ## Planeación
 
