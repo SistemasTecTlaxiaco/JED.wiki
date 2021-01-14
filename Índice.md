@@ -1,4 +1,4 @@
-# ÍNDICE
+
 ***
 ## Producto DRS Inicio.
 ***
