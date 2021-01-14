@@ -33,9 +33,14 @@
 * [Gestión de Repositorios Servidor de producción](https://github.com/Dessoftjed/JED/wiki/Gestión-de-Repositorios-Servidor-de-producción)
 * [Metodología de desarrollo](https://github.com/Dessoftjed/JED/wiki/Metodología-de-desarrollo)
 * [Metodología de desarrollo Ejecución](https://github.com/Dessoftjed/JED/wiki/Metodología-de-desarrollo-Ejecución)
-##Sprint 1
+## Sprint 1
 
-##Sprint 2
+## Sprint 2
+
+## Sprint 3
+
+## Sprint 4
+
 ### Conclusión
 
 ### Anexos Cierre
