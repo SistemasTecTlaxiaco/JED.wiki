@@ -5,7 +5,7 @@
 
   #+BEGIN_QUOTE
 #+BEGIN_QUOTE
- [[https://user-images.githubusercontent.com/61800187/104549678-efe5d780-55f8-11eb-9597-67cb729c2cf0.jpg ]]       [[https://user-images.githubusercontent.com/61800187/104554720-3b50b380-5602-11eb-9549-945dcf68f0a8.jpg]] [[https://user-images.githubusercontent.com/61800187/104549323-469ee180-55f8-11eb-93b2-797953e5ea32.png]]
+    [[https://user-images.githubusercontent.com/61800187/104549678-efe5d780-55f8-11eb-9597-67cb729c2cf0.jpg ]]          [[https://user-images.githubusercontent.com/61800187/104555019-bd40dc80-5602-11eb-8b76-b306b405fde7.jpg ]]           [[https://user-images.githubusercontent.com/61800187/104549323-469ee180-55f8-11eb-93b2-797953e5ea32.png]]
 
                                                
 #+END_QUOTE
@@ -59,13 +59,13 @@ PAULINO JOEL MARTÍNEZ VAZQUEZ.
 
 
 
-*ESPECIALIDAD:*
+*ESPECIALIDAD*:
+DESARROLLO DE SOFTWARE ISIE-DES-2019-01.
 
 
-DESARROLLO DE SOFTWARE ISIE-DES-2019-01
-*SEMESTRE:*
 
-7US
+*SEMESTRE*:
+7US.
 
 *LUGAR Y FECHA:*
 
