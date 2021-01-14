@@ -28,6 +28,7 @@
 ## Producto DRA
 * [Vistas de Casos de Usos](https://github.com/Dessoftjed/JED/wiki/Vistasde-Casos-de-Usos)
 * [Diagrama de Clases](https://github.com/Dessoftjed/JED/wiki/Diagrama-de-Clases)
+* [Vistas de proceso](https://github.com/Dessoftjed/JED/wiki/Vistas-de-proceso)
 
 ### Conclusión
 
