@@ -11,6 +11,7 @@
 * [Catálogo de requisitos del sistema](https://github.com/Dessoftjed/JED/wiki/Catálogo-de-requisitos-del-sistema)
 * [Requisitos de Almacenamiento de Información](https://github.com/Dessoftjed/JED/wiki/Requisitos-de-almacenamiento-de-información)
 * [Requisitos funcionales](https://github.com/Dessoftjed/JED/wiki/Requisitos-funcionales)
+* [Diagramas de casos de uso](https://github.com/Dessoftjed/JED/wiki/Diagramas-de-casos-de-uso)
 * [Definición de actores](https://github.com/Dessoftjed/JED/wiki/Definici%C3%B3n-de-actores)
 * [Casos de uso del sistema](https://github.com/Dessoftjed/JED/wiki/Casos-de-uso-del-sistema)
 * [Requisitos no funcionales](https://github.com/Dessoftjed/JED/wiki/Requisitos-funcionales)
