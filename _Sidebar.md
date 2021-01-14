@@ -29,6 +29,10 @@
 * [Vistas de Casos de Usos](https://github.com/Dessoftjed/JED/wiki/Vistasde-Casos-de-Usos)
 * [Diagrama de Clases](https://github.com/Dessoftjed/JED/wiki/Diagrama-de-Clases)
 * [Vistas de proceso](https://github.com/Dessoftjed/JED/wiki/Vistas-de-proceso)
+* [Vistas de implementación](https://github.com/Dessoftjed/JED/wiki/Vistas-de-implementación)
+* [Gestión de Repositorios Servidor de producción](https://github.com/Dessoftjed/JED/wiki/Gestión-de-Repositorios-Servidor-de-producción)
+* [Metodología de desarrollo](https://github.com/Dessoftjed/JED/wiki/Metodología-de-desarrollo)
+* [Metodología de desarrollo Ejecución](https://github.com/Dessoftjed/JED/wiki/Metodología-de-desarrollo-Ejecución)
 
 ### Conclusión
 
