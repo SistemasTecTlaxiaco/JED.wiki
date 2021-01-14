@@ -26,7 +26,7 @@
 * [Costos de desarrollo del proyecto](https://github.com/Dessoftjed/JED/wiki/Costos-de-desarrollo-del-proyecto)
 * [Rol y perfil del equipo de desarrollo](https://github.com/Dessoftjed/JED/wiki/Rol-y-perfil-del-equipo-de-desarrollo)
 #### Producto DRA
-
+* [Vistas de Casos de Usos](https://github.com/Dessoftjed/JED/wiki/Vistas-de-Casos-de-Usos)
 ##### Conclusión
 
 ###### Anexos Cierre
