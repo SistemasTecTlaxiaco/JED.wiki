@@ -23,6 +23,7 @@
 ### Plan de calidad
 * [Tareas del Plan de Calidad](https://github.com/Dessoftjed/JED/wiki/Tareas-del-Plan-de-Calidad)
 * [Test Case (Test link)](https://github.com/Dessoftjed/JED/wiki/Test-Case-(Test-link))
+* [Costos de desarrollo del proyecto](https://github.com/Dessoftjed/JED/wiki/Costos-de-desarrollo-del-proyecto)
 #### Producto DRA
 
 ##### Conclusión
