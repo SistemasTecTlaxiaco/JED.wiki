@@ -17,9 +17,10 @@
 * [Matriz de rastreabilidad objetivos/requisitos](https://github.com/Dessoftjed/JED/wiki/Matriz-de-rastreabilidad-objetivos-requisitos)
 * [Contrato de inicio de lanzamiento de proyecto](https://github.com/Dessoftjed/JED/wiki/Contrato-de-inicio-de-lanzamiento-de-proyecto)
 ## Planeación
-
+* [Estructura de desglose de proyecto](https://github.com/Dessoftjed/JED/wiki/Estructura-de-desglose-de-proyecto)
+* [Diagrama de actividades de Gantt](https://github.com/Dessoftjed/JED/wiki/Diagrama-de-actividades-de-Gantt)
 ### Plan de calidad
-
+* [Tareas del Plan de Calidad](https://github.com/Dessoftjed/JED/wiki/Tareas-del-Plan-de-Calidad)
 #### Producto DRA
 
 ##### Conclusión
