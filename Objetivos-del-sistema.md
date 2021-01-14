@@ -14,12 +14,4 @@
 > > ### **OBJ-04 Información de ventas**
 > > ![](https://user-images.githubusercontent.com/61800187/104651804-c753f100-567d-11eb-8a06-52505f05d193.png)
 > > ![](https://user-images.githubusercontent.com/61800187/104651874-e2befc00-567d-11eb-89be-88b5fea1702d.PNG)
-> > ## **ACTAS DE ACUERDOS**
-> > ### **Eficiencia**
-> > ![](https://user-images.githubusercontent.com/61800187/104652229-6b3d9c80-567e-11eb-997d-019b716bb9f6.PNG)
-> > ### **Acuerdos y Actividades Pendientes**
-> > ![](https://user-images.githubusercontent.com/61800187/104652242-709ae700-567e-11eb-972e-4d7c5133ead3.PNG)
-> > #### **Fase: Inicio del proyecto para la Agilización de los procesos de gestión de restaurantes.**
-> > ![](https://user-images.githubusercontent.com/61800187/104653002-8e1c8080-567f-11eb-9971-39d66fd7b12c.png)
-> > ## **Catalogo de Requisitos del sistema.**
-> > ![](https://user-images.githubusercontent.com/61800187/104652259-77c1f500-567e-11eb-8b7e-639fa7f9b706.PNG)
+
