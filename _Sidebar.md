@@ -2,6 +2,7 @@
 * [Portada](https://github.com/devjed2020/Repo3/wiki/Portada)
 * [Índice](https://github.com/devjed2020/Repo3/wiki/Índice)
 * [Lista_de_figuras](https://github.com/devjed2020/Repo3/wiki/Lista de figuras)
+
 * [Lista de tablas](https://github.com/devjed2020/Repo3/wiki/Lista de tablas)
 * [Introducción](https://github.com/devjed2020/Repo3/wiki/Introducción)
 * [Participantes del proyecto](https://github.com/devjed2020/Repo3/wiki/Participantes en el proyecto)
