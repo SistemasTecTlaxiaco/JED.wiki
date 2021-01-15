@@ -21,3 +21,8 @@
 
 ![wiki-6](https://user-images.githubusercontent.com/61806280/104666964-b5cd1200-569a-11eb-9c54-6edf0938ed37.PNG)
 
+# ANEXOS
+
+## Creación de la sección de registro de los admiradores y clientes.
+![wiki-7](https://user-images.githubusercontent.com/61806280/104667127-fd539e00-569a-11eb-9a1f-a627a9eedfd5.PNG)
+# __Ilustración 1: Sección de registro de los administradores y clientes.
