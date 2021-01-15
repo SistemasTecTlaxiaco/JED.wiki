@@ -55,8 +55,6 @@
 
 ![wiki-21](https://user-images.githubusercontent.com/61806280/104668203-47d61a00-569d-11eb-8842-2b74f2584e7d.png)
 
-![wiki22](https://user-images.githubusercontent.com/61806280/104668209-4ad10a80-569d-11eb-8823-277fb7a58203.png)
-![wiki23](https://user-images.githubusercontent.com/61806280/104668215-4c9ace00-569d-11eb-8919-40bb3753a99f.png)
 
 ![wiki24](https://user-images.githubusercontent.com/61806280/104668277-69cf9c80-569d-11eb-9ed3-fb8774fae0b8.PNG)
 
