@@ -12,8 +12,12 @@
 
 # DEFINICIÓN DE LOS CASOS DE PRUEBAS
 ![wiki-2](https://user-images.githubusercontent.com/61806280/104666794-5bcc4c80-569a-11eb-82d4-00f81e5a2ff3.PNG)
+
 ![wiki-3](https://user-images.githubusercontent.com/61806280/104666890-8dddae80-569a-11eb-8934-f431c27cbf3f.PNG)
+
 ![wiki-4](https://user-images.githubusercontent.com/61806280/104666911-99c97080-569a-11eb-986d-fbde7fe2132a.PNG)
+
 ![wiki-5](https://user-images.githubusercontent.com/61806280/104666931-a51c9c00-569a-11eb-9273-a2e4b418f57c.PNG)
+
 ![wiki-6](https://user-images.githubusercontent.com/61806280/104666964-b5cd1200-569a-11eb-9c54-6edf0938ed37.PNG)
 
