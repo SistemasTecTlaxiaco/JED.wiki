@@ -8,3 +8,4 @@
 ##  Además de que permite al cliente garantizar la eficacia y eficiencia del proyecto a entregar considerando la efectividad y el impacto al ser aplicado.
 
 # TRAZABILIDAD DE LOS CASOS DE PRUEBAS-REQUISITOS
+![wiki-1](https://user-images.githubusercontent.com/61806280/104665944-3b02f780-5698-11eb-990d-ff196fdcb2b4.PNG)
