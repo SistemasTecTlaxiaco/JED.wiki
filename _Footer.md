@@ -4,6 +4,7 @@
 
 ## Alcance de las pruebas:
 # Teniendo en cuenta el documento, el equipo de trabajo pretende realizar las pruebas, de manera incremental, por módulo. Obteniendo así los criterios para modificar aquellas pruebas que no cumplan con objetivo principal planteado para el desarrollo del proyecto. 
-Además de que permite al cliente garantizar la eficacia y eficiencia del proyecto a entregar considerando la efectividad y el impacto al ser aplicado.
+
+# Además de que permite al cliente garantizar la eficacia y eficiencia del proyecto a entregar considerando la efectividad y el impacto al ser aplicado.
 
 ## TRAZABILIDAD DE LOS CASOS DE PRUEBAS-REQUISITOS
