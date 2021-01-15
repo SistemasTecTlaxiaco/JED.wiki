@@ -24,7 +24,8 @@
 ***
 * **Estructura de desglose de proyecto.**
 * **Diagrama de actividades de Gantt.**
-* **Plan de Calidad.**
+## Plan de Calidad.
+***
 * **Tareas del Plan de Calidad.**
 * **Test Case (Test link).**
 * **Costos de desarrollo del proyecto.**
