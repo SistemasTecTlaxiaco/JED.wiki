@@ -26,4 +26,4 @@
 
 ## Creación de la sección de registro de los admiradores y clientes.
 ![wiki-7](https://user-images.githubusercontent.com/61806280/104667127-fd539e00-569a-11eb-9a1f-a627a9eedfd5.PNG)
-# __Ilustración 1: Sección de registro de los administradores y clientes.
+# ****Ilustración 1: Sección de registro de los administradores y clientes.
