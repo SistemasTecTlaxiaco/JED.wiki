@@ -42,16 +42,16 @@
 * [Sprint 2](https://github.com/Dessoftjed/JED/wiki/Sprint-2)
 
 ## Sprint 3
-* [Sprint 3](https://github.com/Dessoftjed/JED/wiki/Sprint3)
+* [Sprint 3](https://github.com/Dessoftjed/JED/wiki/Sprint-3)
 
 ## Sprint 4
 * [Sprint 4](https://github.com/Dessoftjed/JED/wiki/Sprint-4)
 
 ### Conclusión
-* [Conclusión](https://github.com/Dessoftjed/JED/wiki/Conclu)
+* [Conclusión](https://github.com/Dessoftjed/JED/wiki/Conclusión)
 
 ### Anexos Cierre
 * [Anexos Cierre](https://github.com/Dessoftjed/JED/wiki/Anexos-Cierre)
 
 ### Acrónimos
-* [Acrónimos](https://github.com/Dessoftjed/JED/wiki/Acro)
+* [Acrónimos](https://github.com/Dessoftjed/JED/wiki/Acrónimos)
