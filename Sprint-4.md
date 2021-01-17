@@ -1,2 +1,2 @@
-![wiki42](https://user-images.githubusercontent.com/61806280/104849529-c86c6480-58af-11eb-9af0-9421025081d8.png)
+![wiki43](https://user-images.githubusercontent.com/61806280/104849530-c99d9180-58af-11eb-8ab8-748b9c4af007.png)
 ## Ilustración 74: Listado de códigos a realizar en cierre de sprint
