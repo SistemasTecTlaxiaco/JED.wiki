@@ -36,13 +36,13 @@
 * [Metodología de desarrollo](https://github.com/Dessoftjed/JED/wiki/Metodología-de-desarrollo)
 * [Metodología de desarrollo Ejecución](https://github.com/Dessoftjed/JED/wiki/Metodología-de-desarrollo-Ejecución)
 ## Sprint 1
-* [Sprint Inicio](https://github.com/Dessoftjed/JED/wiki/Sprint-1)
+* [Sprint 1](https://github.com/Dessoftjed/JED/wiki/Sprint-1)
 ## Sprint 2
-* [Sprint Inicio](https://github.com/Dessoftjed/JED/wiki/Sprint-2)
+* [Sprint 2](https://github.com/Dessoftjed/JED/wiki/Sprint-2)
 ## Sprint 3
-* [Sprint Inicio](https://github.com/Dessoftjed/JED/wiki/Sprint-1)
+* [Sprint 3](https://github.com/Dessoftjed/JED/wiki/Sprint-1)
 ## Sprint 4
-* [Sprint Inicio](https://github.com/Dessoftjed/JED/wiki/Sprint-1)
+* [Sprint 4](https://github.com/Dessoftjed/JED/wiki/Sprint-1)
 ### Conclusión
 * [Conclu](https://github.com/Dessoftjed/JED/wiki/Conclu)
 ### Anexos Cierre
