@@ -99,5 +99,4 @@ a los Bonus otorgados a los clientes.
 ![wiki-21](https://user-images.githubusercontent.com/61806280/104668203-47d61a00-569d-11eb-8842-2b74f2584e7d.png)
 ## Ilustración 53: Visualización de las pruebas.
 
-![wiki24](https://user-images.githubusercontent.com/61806280/104668277-69cf9c80-569d-11eb-9ed3-fb8774fae0b8.PNG)
 ## Ilustración 54: Visualización de las pruebas en la gráfica.
