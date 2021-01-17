@@ -44,8 +44,8 @@
 ## Sprint 4
 * [Sprint 4](https://github.com/Dessoftjed/JED/wiki/Sprint-1)
 ### Conclusión
-* [Conclu](https://github.com/Dessoftjed/JED/wiki/Conclu)
+* [Conclusión](https://github.com/Dessoftjed/JED/wiki/Conclu)
 ### Anexos Cierre
 * [Anexos Cierre](https://github.com/Dessoftjed/JED/wiki/Anexos-Cierre)
 ### Acrónimos
-* [Acro](https://github.com/Dessoftjed/JED/wiki/Acro)
+* [Acrónimos](https://github.com/Dessoftjed/JED/wiki/Acro)
