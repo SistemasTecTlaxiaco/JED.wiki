@@ -1,4 +1,4 @@
 # Metodología de desarrollo
 
-![wiki37](https://user-images.githubusercontent.com/61806280/104668498-cfbc2400-569d-11eb-8cda-cb9dad181d84.png)
+![wiki38](https://user-images.githubusercontent.com/61806280/104668500-d054ba80-569d-11eb-8ac2-4bb8a282c57f.png)
 ## Ilustración 69: Metodología de desarrollo.
