@@ -41,12 +41,6 @@
 ## Sprint 2
 * [Sprint 2](https://github.com/Dessoftjed/JED/wiki/Sprint-2)
 
-## Sprint 3
-* [Sprint 3](https://github.com/Dessoftjed/JED/wiki/Sprint-1)
-
-## Sprint 4
-* [Sprint 4](https://github.com/Dessoftjed/JED/wiki/Sprint-1)
-
 ### Conclusión
 * [Conclusión](https://github.com/Dessoftjed/JED/wiki/Conclu)
 
