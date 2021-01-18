@@ -17,7 +17,6 @@
 * [Casos de uso del sistema](https://github.com/Dessoftjed/JED/wiki/Casos-de-uso-del-sistema)
 * [Requisitos no funcionales](https://github.com/Dessoftjed/JED/wiki/Requisitos-no-funcionales)
 * [Matriz de rastreabilidad objetivos/requisitos](https://github.com/Dessoftjed/JED/wiki/Matriz-de-rastreabilidad-objetivos-requisitos)
-* [Contrato de inicio de lanzamiento de proyecto](https://github.com/Dessoftjed/JED/wiki/Contrato-de-inicio-de-lanzamiento-de-proyecto)
 ## Planeación
 * [Estructura de desglose de proyecto](https://github.com/Dessoftjed/JED/wiki/Estructura-de-desglose-de-proyecto)
 * [Diagrama de actividades de Gantt](https://github.com/Dessoftjed/JED/wiki/Diagrama-de-actividades-de-Gantt)
