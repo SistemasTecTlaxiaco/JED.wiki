@@ -26,6 +26,7 @@ Además de que permite al cliente garantizar la eficacia y eficiencia del proyec
 
 Creación de la sección de registro de los admiradores y clientes.
 ![wiki-7](https://user-images.githubusercontent.com/61806280/104667127-fd539e00-569a-11eb-9a1f-a627a9eedfd5.PNG)
+
 _Ilustración 39: Sección de registro de los administradores y clientes._
 
 Se crea un caso de prueba el cual consiste en la creación de un login para el inicio de sesión de los administradores, así como la validación para que el acceso sea solamente para los usuarios privilegiados con esos atributos de administradores. Para ello este caso tendrá una prioridad media, así como una estimación de 3min de tipo funcional el resultado esperado de este caso de prueba es ingresar con los datos correctos y tener una interfaz de bienvenida.
