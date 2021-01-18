@@ -1,1 +1,1 @@
-# Estas visualizando Diagrama de actividades de Gantt
+![](https://user-images.githubusercontent.com/72161093/104877834-55e79d00-5920-11eb-900c-f1766f761c77.png)
