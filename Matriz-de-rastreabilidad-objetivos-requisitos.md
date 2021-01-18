@@ -1,1 +1,1 @@
-# Estas visualizando Matriz de rastreabilidad objetivos/requisitos
+![](https://user-images.githubusercontent.com/72161093/104877463-81b65300-591f-11eb-8e62-bf8e45898d55.png)
