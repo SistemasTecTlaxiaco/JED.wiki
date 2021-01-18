@@ -1,7 +1,7 @@
 ****
 >  # ROL. 
  > > ## JEFE DE PROYECTO  
-           EMMANUEL RIAÑO HERNÁNDEZ	
+           DIEGO GARCÍA BAUTISTA	
 > > ## PROGRAMADOR
          PAULINO JOEL MARTÍNEZ VÁSQUEZ
 > > ## ANALISTA
