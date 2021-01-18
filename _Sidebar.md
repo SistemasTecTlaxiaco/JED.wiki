@@ -15,7 +15,7 @@
 * [Diagramas de casos de uso](https://github.com/Dessoftjed/JED/wiki/Diagramas-de-casos-de-uso)
 * [Definición de actores](https://github.com/Dessoftjed/JED/wiki/Definici%C3%B3n-de-actores)
 * [Casos de uso del sistema](https://github.com/Dessoftjed/JED/wiki/Casos-de-uso-del-sistema)
-* [Requisitos no funcionales](https://github.com/Dessoftjed/JED/wiki/Requisitos-funcionales)
+* [Requisitos no funcionales]
 * [Matriz de rastreabilidad objetivos/requisitos](https://github.com/Dessoftjed/JED/wiki/Matriz-de-rastreabilidad-objetivos-requisitos)
 * [Contrato de inicio de lanzamiento de proyecto](https://github.com/Dessoftjed/JED/wiki/Contrato-de-inicio-de-lanzamiento-de-proyecto)
 ## Planeación
