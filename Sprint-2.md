@@ -1,2 +1,2 @@
-![wiki41](https://user-images.githubusercontent.com/61806280/104848823-18492c80-58ac-11eb-8ec5-1e0f739144c8.png)
-_Ilustración 72: Listado de códigos a realizar en planeación._
+![wiki54](https://user-images.githubusercontent.com/61806280/105132780-1b613a00-5ab1-11eb-966f-511a716a8aa0.PNG)
+_Ilustración 73: Listado de códigos a realizar en ejecución._
