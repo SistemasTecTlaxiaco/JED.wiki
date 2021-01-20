@@ -4,3 +4,6 @@ _Ilustración 73: Listado de códigos a realizar en ejecución._
 ## Codificacion
 ![](https://user-images.githubusercontent.com/72161093/105138532-a4c93a00-5aba-11eb-8b1b-88867293800d.png)
 ![](https://user-images.githubusercontent.com/72161093/105138566-b0b4fc00-5aba-11eb-905a-1270bb9805be.png)
+
+## Vista
+![](https://user-images.githubusercontent.com/72161093/105138811-09849480-5abb-11eb-9b8c-3801c5b9030c.jpg)
