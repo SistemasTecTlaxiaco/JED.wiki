@@ -5,7 +5,7 @@ _Ilustración 91: Listado de códigos a realizar en cierre de sprint_
 ![](https://user-images.githubusercontent.com/72161093/105140251-08546700-5abd-11eb-892f-be4ebceac422.png)
 _Ilustración 92: Codificación acerca de las mesas._
 
-## Vista
+## Pruebas 
 ![](https://user-images.githubusercontent.com/72161093/105140488-67b27700-5abd-11eb-8364-df4ddd87bcbf.jpg)
 _Ilustración 93: Visualización acerca de una mesa._
 
