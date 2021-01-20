@@ -21,4 +21,5 @@ _Ilustración 88: Prueba en test rail._
 _Ilustración 89: Casos de prueba referentes a la categoría de reserva._
 
 ![5](https://user-images.githubusercontent.com/61806280/105143862-0b058b00-5ac2-11eb-8480-89c87616bcc8.png)
+
 _Ilustración 90: Visualización del reporte que genera test rail al realizar las pruebas._
