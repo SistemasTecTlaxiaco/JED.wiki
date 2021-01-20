@@ -7,3 +7,4 @@ _Ilustración 73: Listado de códigos a realizar en ejecución._
 
 ## Vista
 ![](https://user-images.githubusercontent.com/72161093/105138811-09849480-5abb-11eb-9b8c-3801c5b9030c.jpg)
+![](https://user-images.githubusercontent.com/72161093/105138986-4781b880-5abb-11eb-973f-50030f52a5e4.jpg)
