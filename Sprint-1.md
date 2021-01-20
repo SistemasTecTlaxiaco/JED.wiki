@@ -12,6 +12,7 @@ _Ilustración 74: Vista del Login._
 _Ilustración 75: Visualización de proceso de acceso al login._
 ## Prueba en test rail
 ![wiki-7](https://user-images.githubusercontent.com/61806280/105139421-e9a1a080-5abb-11eb-803a-3d4c4a426d0f.PNG)
+
 _Ilustración 76: Sección de registro de los administradores._
 
 Se crea un caso de prueba el cual consiste en la creación de un login para el inicio de sesión de los administradores, así como la validación para que el acceso sea solamente para los usuarios privilegiados con esos atributos de administradores. Para ello este caso tendrá una prioridad media, así como una estimación de 3min de tipo funcional el resultado esperado de este caso de prueba es ingresar con los datos correctos y tener una interfaz de bienvenida.
