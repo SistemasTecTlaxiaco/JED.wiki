@@ -1,2 +1,2 @@
-![wiki40](https://user-images.githubusercontent.com/61806280/104848943-c6ed6d00-58ac-11eb-977e-1d6a76e9dca9.png)
-_Ilustración 71: Listado de códigos a realizar en inicio de sprint._
+![wiki41](https://user-images.githubusercontent.com/61806280/104848823-18492c80-58ac-11eb-8ec5-1e0f739144c8.png)
+_Ilustración 72: Listado de códigos a realizar en planeación._
