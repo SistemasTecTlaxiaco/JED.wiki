@@ -22,7 +22,7 @@
 * [Diagrama de actividades de Gantt](https://github.com/Dessoftjed/JED/wiki/Diagrama-de-actividades-de-Gantt)
 ## Plan de calidad
 * [Tareas del Plan de Calidad](https://github.com/Dessoftjed/JED/wiki/Tareas-del-Plan-de-Calidad)
-* [Test Case (Test link)](https://github.com/Dessoftjed/JED/wiki/Test-Case-(Test-link))
+* [Test Case (Test Rail)](https://github.com/Dessoftjed/JED/wiki/Test-Case-(Test-Rail))
 * [Costos de desarrollo del proyecto](https://github.com/Dessoftjed/JED/wiki/Costos-de-desarrollo-del-proyecto)
 * [Rol y perfil del equipo de desarrollo](https://github.com/Dessoftjed/JED/wiki/Rol-y-perfil-del-equipo-de-desarrollo)
 ## Producto DRA
