@@ -13,10 +13,12 @@ _Ilustración 81: Visualización de vistas._
 
 ## Pruebas en test rail
 ![3](https://user-images.githubusercontent.com/61806280/105142795-9ed65780-5ac0-11eb-9108-224747629b91.png)
+
 _Ilustración 82:. Prueba en test rail._
 
 ![wiki 10](https://user-images.githubusercontent.com/61806280/105142406-2ec7d180-5ac0-11eb-9b50-9e19bc1ebb00.png)
 _Ilustración 83: Casos de prueba referentes a la reserva._
 
 ![4](https://user-images.githubusercontent.com/61806280/105142913-c1687080-5ac0-11eb-90f1-e5985ad4c53e.png)
+
 _Ilustración 84: Grafica que nos muestra al realizar las pruebas en el Sprint 2._
