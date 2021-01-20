@@ -1,2 +1,3 @@
-![wiki42](https://user-images.githubusercontent.com/61806280/104867455-84f11500-5906-11eb-8626-ae5fbdd71e2b.png)
-_Ilustración 73: Listado de códigos a realizar en ejecución y seguimiento._
+
+![wiki55](https://user-images.githubusercontent.com/61806280/105132911-5e231200-5ab1-11eb-82c8-76df6ae459c3.PNG)
+_Ilustración 73: Listado de códigos a realizar en seguimiento y control._
