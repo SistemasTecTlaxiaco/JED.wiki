@@ -9,6 +9,7 @@ _Ilustración 86: Codificación de categoría de reserva que se desea ordenar._
 ## Vista
 ![](https://user-images.githubusercontent.com/72161093/105139657-25d50100-5abc-11eb-84ce-a4d02c669bba.jpg)
 ![](https://user-images.githubusercontent.com/72161093/105139862-79dfe580-5abc-11eb-9acf-97b4205e6186.jpg)
+
 _Ilustración 87: Visualización del Sprint 3._
 
 ## Pruebas en Test Rail
