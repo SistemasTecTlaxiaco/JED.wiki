@@ -14,7 +14,8 @@ _Ilustración 87: Visualización del Sprint 3._
 ## Pruebas en Test Rail
 
 ![1](https://user-images.githubusercontent.com/61806280/105143491-8b77bc00-5ac1-11eb-9561-4cd7ce18e16e.png)
+
 _Ilustración 88: Prueba en test rail._
 
 ![wiki-13](https://user-images.githubusercontent.com/61806280/105143600-ae09d500-5ac1-11eb-8e52-f19b9d92796b.png)
-_Ilustración 89: ._
+_Ilustración 89: Casos de prueba referentes a la categoría de reserva._
