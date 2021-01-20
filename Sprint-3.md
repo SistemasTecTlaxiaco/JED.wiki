@@ -1,3 +1,10 @@
 
 ![wiki55](https://user-images.githubusercontent.com/61806280/105132911-5e231200-5ab1-11eb-82c8-76df6ae459c3.PNG)
 _Ilustración 74: Listado de códigos a realizar en seguimiento y control._
+
+##Codificación
+![](https://user-images.githubusercontent.com/72161093/105139433-ed352780-5abb-11eb-8e54-b064de7d8c31.png)
+
+##Vista
+![](https://user-images.githubusercontent.com/72161093/105139657-25d50100-5abc-11eb-84ce-a4d02c669bba.jpg)
+![](https://user-images.githubusercontent.com/72161093/105139862-79dfe580-5abc-11eb-9acf-97b4205e6186.jpg)
