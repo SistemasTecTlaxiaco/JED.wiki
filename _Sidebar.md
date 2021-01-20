@@ -35,7 +35,7 @@
 * [Metodología de desarrollo](https://github.com/Dessoftjed/JED/wiki/Metodología-de-desarrollo)
 * [Metodología de desarrollo Ejecución](https://github.com/Dessoftjed/JED/wiki/Metodología-de-desarrollo-Ejecución)
 ## Sprint 0
-
+* [Sprint 0](https://github.com/Dessoftjed/JED/wiki/Sprint-0)
 ## Sprint 1
 * [Sprint 1](https://github.com/Dessoftjed/JED/wiki/Sprint-1)
 
