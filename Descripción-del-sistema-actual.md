@@ -17,3 +17,5 @@ desarrollo del restaurante proporcionando al usuario la obtención de un servici
 *  Reservaciones
 * Información del personal
 * Información del dueño
+
+_[Regresar a Home](https://github.com/SistemasTecTlaxiaco/JED/wiki/Home)_
