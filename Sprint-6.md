@@ -30,9 +30,9 @@ _Ilustración 108: Codificación del tercer objeto y funciones._
 
 # Pruebas en TestRail
 En esta sección se crea un caso de prueba el cual consiste en interactuar con el objeto 3D en la sistema.
-![Captura-8](https://user-images.githubusercontent.com/61806280/124934036-ff534580-dfc9-11eb-81ef-687a5038ec10.JPG)
+![Captura-9](https://user-images.githubusercontent.com/61806280/124934577-75f04300-dfca-11eb-86b6-29246a953ca5.JPG)
 _Ilustración 109: Codificación del tercer objeto y funciones._
 
 Visualización de la prueba al cuarto objeto 3D en el sistema.
-![Captura-9](https://user-images.githubusercontent.com/61806280/124934577-75f04300-dfca-11eb-86b6-29246a953ca5.JPG)
+![Captura-6](https://user-images.githubusercontent.com/61806280/124934848-bcde3880-dfca-11eb-889b-af18c5700c1a.JPG)
 _Ilustración 110: Codificación del tercer objeto y funciones._
