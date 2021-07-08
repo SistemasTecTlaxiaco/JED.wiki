@@ -1,7 +1,9 @@
+Objeto N. 1
+
 # Codificación
 
 # Pruebas
-_Ilustración 95: Agregando casos de usos del objeto 3D._
+_Ilustración 95: Vista del objeto 3D en el sistema._
 
 # Pruebas en TestRail
 Ventana para registra los casos de usos del objeto 3D a utilizar en el sistema.
@@ -15,3 +17,4 @@ _Ilustración 97: Agregando casos de usos del objeto 3D._
 Visualización de la prueba al primer objeto 3D.
 ![Captura-3](https://user-images.githubusercontent.com/61806280/124923518-1db44380-dfc0-11eb-81ce-d42f5b2abe41.JPG)
 _Ilustración 98: Visualización de la prueba aprobada en TestRail._
+
