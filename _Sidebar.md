@@ -49,6 +49,11 @@
 * [Sprint 4](https://github.com/Dessoftjed/JED/wiki/Sprint-4)
 
 # Realidad Aumentada
+## Sprint 5
+* [Sprint 5](https://github.com/Dessoftjed/JED/wiki/Sprint-5)
+
+## Sprint 6
+* [Sprint 6](https://github.com/Dessoftjed/JED/wiki/Sprint-6)
 
 ### Conclusión
 * [Conclusión](https://github.com/Dessoftjed/JED/wiki/Conclusión)
