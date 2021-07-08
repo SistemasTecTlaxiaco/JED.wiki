@@ -1,4 +1,4 @@
-**# Objeto N. 1**
+** Objeto N. 1**
 
 # Codificación
 
