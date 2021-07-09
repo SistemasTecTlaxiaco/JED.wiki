@@ -2,6 +2,7 @@
 
 # Codificación
 Inicio de nuestra etiqueta script el cual contendrá una etiqueta src, que básicamente contiene la ubicación de nuestros modelos 3d.
+
 ![codigo-1](https://user-images.githubusercontent.com/61806280/125014844-0151ee80-e034-11eb-859b-048eda442271.jpg)
 
 _Ilustración 95: Inserción de script._
