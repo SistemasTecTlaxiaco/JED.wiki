@@ -4,6 +4,7 @@
 En sección creamos la estructura para nuestro modelo 3d “Postre”, especificando la ruta del modelo, utilizamos la librería ar, y definimos los parámetros.
 
 ![codigo-4](https://user-images.githubusercontent.com/61806280/125021980-51837d80-e041-11eb-8cd9-4ad432476361.jpg)
+
 _Ilustración 104: Codificación del tercer objeto y funciones._
 
 # Pruebas
