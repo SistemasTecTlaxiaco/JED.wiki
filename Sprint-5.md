@@ -13,6 +13,9 @@ Creamos la primera estructura para nuestro modelo 3d “Sushi”, especificando 
 _Ilustración 96: Codificación del primer objeto y funciones._
 
 # Pruebas
+Visualización del primer objeto 3D cargado en el sistema.
+![Sushi](https://user-images.githubusercontent.com/61806280/125085076-ced5df00-e08f-11eb-8ea2-c784f15fe7b6.JPG)
+
 _Ilustración 97: Vista del objeto 3D en el sistema._
 
 # Pruebas en TestRail
@@ -37,13 +40,16 @@ Creamos la segunda estructura para nuestro modelo 3d “Helado”, especificando
 _Ilustración 101: Codificación del segundo objeto y funciones._
 
 # Pruebas
+![Helado](https://user-images.githubusercontent.com/61806280/125085679-75ba7b00-e090-11eb-92cf-93270b692305.JPG)
+
+_Ilustración 102: Observamos el objeto 3D que se visualiza exitosamente en el sistema "FoodSystematic"._
 
 # Pruebas en TestRail
 En esta sección se crea un caso de prueba el cual consiste en la elección del objeto 3D a visualizarse en la plataforma.
 ![Captura-7](https://user-images.githubusercontent.com/61806280/124931542-ee093980-dfc7-11eb-83e6-bee0fb54e9d2.JPG)
-_Ilustración 102: Agregando casos de usos del segundo objeto 3D._
+_Ilustración 103: Agregando casos de usos del segundo objeto 3D._
 
 Visualización de la prueba realizada para el segundo objeto 3D que se visualizara en el sistema.
 ![Captura-4](https://user-images.githubusercontent.com/61806280/124930312-d67d8100-dfc6-11eb-8a3c-51e510b8d3f8.JPG)
-_Ilustración 103: Visualización de la prueba aprobada en TestRail._
+_Ilustración 104: Visualización de la prueba aprobada en TestRail._
 
