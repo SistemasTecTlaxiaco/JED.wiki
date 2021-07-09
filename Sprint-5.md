@@ -14,6 +14,7 @@ _Ilustración 96: Codificación del primer objeto y funciones._
 
 # Pruebas
 Visualización del primer objeto 3D cargado en el sistema.
+
 ![Sushi](https://user-images.githubusercontent.com/61806280/125085076-ced5df00-e08f-11eb-8ea2-c784f15fe7b6.JPG)
 
 _Ilustración 97: Vista del objeto 3D en el sistema._
@@ -40,6 +41,8 @@ Creamos la segunda estructura para nuestro modelo 3d “Helado”, especificando
 _Ilustración 101: Codificación del segundo objeto y funciones._
 
 # Pruebas
+Visualización del segundo objeto 3D cargado en el sistema.
+
 ![Helado](https://user-images.githubusercontent.com/61806280/125085679-75ba7b00-e090-11eb-92cf-93270b692305.JPG)
 
 _Ilustración 102: Observamos el objeto 3D que se visualiza exitosamente en el sistema "FoodSystematic"._
