@@ -3,10 +3,12 @@
 # Codificación
 Inicio de nuestra etiqueta script el cual contendrá una etiqueta src, que básicamente contiene la ubicación de nuestros modelos 3d.
 ![codigo-1](https://user-images.githubusercontent.com/61806280/125014844-0151ee80-e034-11eb-859b-048eda442271.jpg)
+
 _Ilustración 95: Inserción de script._
 
 Creamos la primera estructura para nuestro modelo 3d “Sushi”, especificando la ruta del modelo, utilizamos también ar, y definimos los parámetros.
 ![codigo-2](https://user-images.githubusercontent.com/61806280/125014997-49711100-e034-11eb-9618-2cf44371dfd7.jpg)
+
 _Ilustración 96: Inserción de script._
 
 # Pruebas
@@ -30,6 +32,7 @@ _Ilustración 100: Visualización de la prueba aprobada en TestRail._
 # Codificación
 Creamos la segunda estructura para nuestro modelo 3d “Helado”, especificando la ruta del modelo, utilizamos las librerías  ar, y definimos los parámetros.
 ![codigo-3](https://user-images.githubusercontent.com/61806280/125021294-f43afc80-e03f-11eb-9b71-d3847341e02a.jpg)
+
 _Ilustración 101: Codificación del primer objeto y funciones._
 
 # Pruebas
